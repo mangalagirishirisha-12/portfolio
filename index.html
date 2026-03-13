@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Portfolio</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #EEF3EC;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #9CAF88;
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+        }
+
+        .profile {
+            width: 130px;
+            height: 130px;
+            border-radius: 50%;
+            border: 4px solid white;
+            margin-bottom: 10px;
+            object-fit: cover;
+        }
+
+        section {
+            background-color: white;
+            margin: 20px;
+            padding: 18px;
+            border-radius: 12px;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+
+        section:hover {
+            transform: scale(1.02);
+        }
+
+        h2 {
+            color: #6E8B6B;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        .contact p {
+            margin: 6px 0;
+        }
+
+        footer {
+            text-align: center;
+            background-color: #9CAF88;
+            color: white;
+            padding: 12px;
+            margin-top: 20px;
+        }
+
+        button {
+            background-color: #6E8B6B;
+            color: white;
+            border: none;
+            padding: 10px 18px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 15px;
+        }
+
+        button:hover {
+            background-color: #4f6b4d;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    
+    <img src="profile.jpg" alt="pfp" class="profile">
+    <h1><i>SHIRISHA MANGALAGIRI</i></h1>
+    <p>Student | Beginner Web Developer</p>
+</header>
+    <h2>About Me</h2>
+    <p>Hello! My name is Shirisha Mangalagiri. I am studying at KLH University. 
+    I am learning web development and improving my coding skills.</p>
+</section>
+
+<section>
+    <h2>Education</h2>
+    <ul>
+        <li>Bachelor's Degree — KLH University</li>
+        <li>12th Grade — Narayana College</li>
+        <li>10th Grade — Geetha Shri high School</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Skills</h2>
+    <ul>
+        <li>HTML (Basic)</li>
+        <li>CSS (Basic)</li>
+        <li>JavaScript (Learning)</li>
+        <li>MS Office</li>
+    </ul>
+</section>
+
+<section class="contact">
+    <h2>Contact</h2>
+    <p>Email: shirishamangalagiri@email.com</p>
+    <p>Phone: 6304900691</p>
+    <button onclick="showMessage()">Click Me</button>
+</section>
+
+<footer>
+    <p>© 2026 Shirisha Mangalagiri | Portfolio</p>
+</footer>
+
+<script>
+function showMessage() {
+    alert("Thank you for visiting my portfolio!");
+}
+</script>
+
+</body>
+</html>
